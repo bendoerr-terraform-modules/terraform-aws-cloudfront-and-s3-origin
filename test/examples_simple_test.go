@@ -33,7 +33,7 @@ func TestDefaults(t *testing.T) {
 
 	terraformOptions := &terraform.Options{
 		TerraformDir: tempTestFolder,
-		Upgrade:      true,
+		Upgrade:      false,
 		NoColor:      os.Getenv("CI") == "true",
 		Vars: map[string]interface{}{
 			"namespace": strings.ToLower(random.UniqueID()),
